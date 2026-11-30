@@ -19,9 +19,9 @@ jobs:
           channel: stable
 
       - name: Create Flutter project
-        run: |
-          flutter create .
-          --project-name=wingo_analysis
+        run:
+          flutter create . 
+          --project-name ai_colour_analyzer
           flutter pub get
 
       - name: Build APK
