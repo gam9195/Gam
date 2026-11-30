@@ -1,2 +1,2 @@
-# Gam
+# gam
 Colour
